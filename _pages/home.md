@@ -11,17 +11,14 @@ Our research interests lie at the intersection of the theory and application of 
 
   - Probabilistic Machine Learning
       - Uncertainty Estimation
-      - Data efficient learning and adaptation
+      - Data efficient learning and adaptation (applications in speech recognition, music analysis and sensor calibration)
   - Generative AI
-      - Normalizing flows, flow matching, adversarial learning, diffusion models
-      - Sampling methods: Monte Carlo, application in Physics (lattice QCD and statistical physics)
+      - Normalizing flows, flow matching, adversarial learning, diffusion models (applications in Physics and image generation)
+      - Sampling methods: Monte Carlo, application in Physics (lattice QCD, statistical physics and cosmology)
   - Audio signal processing
       - Audio LLMs: textless speech tokenization and fast search
       - Music analysis
       - Speech recognition
-  - Other applications
-      - Image generation
-      - Sensor calibration
 
 See our lab publications [here](/publications/) and other outcomes [here](/outcomes/). 
 
@@ -29,9 +26,8 @@ See our lab publications [here](/publications/) and other outcomes [here](/outco
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr>
-    <a id="news"><h2>News</h2></a>
     <p>
-    <div style="width:100%;overflow-y:scroll; height:180px;">230px
+    <div style="width:100%;overflow-y:scroll; height:180px;">
         <ul id="news">
             <li><b>Oct 2026</b>: Paper ("PairAlign: A Framework for Autoregressive Tokenization via Self-Alignment with Applications to Audio Tokenization") accepted at Trans. ML Research (TMLR). Congratulations Adhiraj.</li>
             <li><b>Sep 2026</b>: Paper ("Evaluating the Intelligibility-Articulatory Fidelity Trade-Off in Speaker-Dependent Articulatory Copy Synthesis") accepted at IEEE SLT. Congratulations Henry.</li>            
