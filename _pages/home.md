@@ -29,6 +29,7 @@ See our lab publications [here](/publications/) and other outcomes [here](/outco
     <p>
     <div style="width:100%;overflow-y:scroll; height:180px;">
         <ul id="news">
+            <li><b>Dec 2026</b>: Paper ("Multilevel Plaquette-Space Sampling for Lattice Gauge Theories with Local Constraint Solves") accepted at ICLR. Congratulations Ankur.</li>
             <li><b>Oct 2026</b>: Paper ("PairAlign: A Framework for Autoregressive Tokenization via Self-Alignment with Applications to Audio Tokenization") accepted at Trans. ML Research (TMLR). Congratulations Adhiraj.</li>
             <li><b>Sep 2026</b>: Paper ("Evaluating the Intelligibility-Articulatory Fidelity Trade-Off in Speaker-Dependent Articulatory Copy Synthesis") accepted at IEEE SLT. Congratulations Henry.</li>            
             <li><b>Sep 2026</b>: Paper ("Symbolic Density Estimators for Unnormalized Distributions") accepted at Trans. ML Research (TMLR). Congratulations Vikas, Riyansha and Shashank.</li>
