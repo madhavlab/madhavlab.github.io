@@ -1,6 +1,6 @@
 ---
 layout: member
-category: PhD-Student
+category: alumni
 title: 'Kavya Ranjan Saxena'
 image: 'kavyars.jpeg'
 date: 2018-12-31

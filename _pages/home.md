@@ -23,9 +23,9 @@ Our research interests lie at the intersection of the theory and application of 
       - Image generation
       - Sensor calibration
 
-See our lab publications [here](/publication/) and other outcomes [here](/outcomes/). 
+See our lab publications [here](/publications/) and other outcomes [here](/outcomes/). 
 
-<!-- ### News
+### News
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr>
@@ -33,33 +33,12 @@ See our lab publications [here](/publication/) and other outcomes [here](/outcom
     <p>
     <div style="width:100%;overflow-y:scroll; height:180px;">230px
         <ul id="news">
-            <li><b>Oct 2024</b>: Paper ("FlowHash: Accelerating Audio Search with Balanced Hashing via Normalizing Flow") accepted in IEEE/ACM Trans. Audio, Speech, Lang. Processing. Congratulations Anup.</li>
-            <li><b>Oct 2024</b>: <a href="https://ieeexplore.ieee.org/document/10682122">Paper</a> accepted in IEEE/ACM Trans. Audio, Speech, Lang. Processing. Congratulations Sagar.</li>
-            <li><b>Oct 2024</b>: Patent Granted: "Machine-Learning Based (ML-Based) Audio Tokenizing System And Method For Indexing And Retrieving Audio Sequences". </li>
-            <li><b>Jun 2024</b>: Prof. Arora gave an invited talk on "Mode-Collapse in Generative Models" at TU Berlin.</li>
-            <li><b>Jun 2024</b>: <a href="https://ieeexplore.ieee.org/document/10564143">Paper</a> accepted in IEEE/ACM Trans. Audio, Speech, Lang. Processing. Congratulations Nagarathna and Thishyan.</li>
-            <li><b>May 2024</b>: <a href="https://ieeexplore.ieee.org/document/10560048">Paper</a> accepted in IEEE Trans. Neural Networks and Learning Sys. Congratulations Swapnil.</li>
-            <li><b>May 2024</b>: Prof. Arora is awarded the PK Kelkar Research Fellowship for three years.</li>
-            <li><b>May 2024</b>: <a href="https://scipost.org/submissions/2401.15948v2/">Paper</a> accepted in Scipost Physics. Congratulations Vikas.</li>
-            <li><b>May 2024</b>: <a href="https://doi.org/10.1109/TASLP.2024.3399614">Paper</a> accepted in IEEE/ACM Trans. Audio, Speech, Lang. Processing. Congratulations Kavya.</li>
-            <li><b>Apr 2024</b>: Patent Granted: "System and Method for Music Training". </li>
-            <li><b>Mar 2024</b>: Prof. Arora gave a talk on "Human machine learning for Searching Big Audio Data" at NIT Calicut.</li>
-            <li><b>Feb 2024</b>: Prof. Arora gave a keynote talk on "Human-machine learning" at ICMLA conference at Chitkara University.</li>
-            <li><b>Dec 2023</b>: <a href="https://wissap23.madhavlab.com" target="_blank">WiSSAP 2023</a> school (AI for Music) concluded successfully. <a href="https://wissap23.madhavlab.com/#schedule" target="_blank">Videos and slides are here.</a> </li>
-            <li><b>Dec 2023</b>: One paper on acoustic event detection using ontology-informed constraints accepted at the <a href="https://2024.ieeeicassp.org" target="_blank"> ICASSP 2024</a>. Congratulations Akshay and Sayeedul!</li>
-            <li><b>August 2023</b>: We are organizing the 16th Winter School on Speech and Audio Processing 2023 (AI for Music) at IIT Kanpur. Register <a href="https://wissap23.madhavlab.com" target="_blank">now</a></li>
-            <li><b>July 2023</b>: A new research project started with Monotype LLC. Positions open for students.</li>
-            <li><b>June 2023</b>: Patent Granted on A Sensor System to read MIDI from Indian Harmoniums. Congratulations Suraj!</li>
-            <li><b>May 2023</b>: One paper on acoustic word embeddings accepted at the INTERSPEECH' 23. Congratulations Adhiraj!</li>
-            <li><b>Feb 2023</b>: Three papers accepted at the ICASSP' 23. Congratulations Sumit, Anup and Akshay!</li>
-            <li><b>Jan 2023</b>: One <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.107.014512" target="_blank">paper</a> on normalizing flows for lattice field theory accepted at the Physical Review D journal. Congratulations Ankur!</li>
-            <li><b>Jan 2023</b>: One <a href="https://openreview.net/forum?id=v8Mi8KU6056" target="_blank">paper</a> on audio representation learning accepted at the ICLR' 23. Congratulations Adhiraj!</li>
-            <li><b>Jan 2023</b>: Kavya and Prof. Arora delivered a <a href="https://dl.acm.org/doi/abs/10.1145/3570991.3571030" target="_blank">tutorial</a> on Meta Learning at the CODS-COMAD' 23 at IIT Bombay. <a href="https://youtu.be/1SSQOE8ClHE?si=ktSEyapmJvTaWsZ5" target="_blank">Video</a></li>
-            <li><b>Dec 2022</b>: One <a href="https://www.scipost.org/SciPostPhysCore.5.4.052" target="_blank">paper</a> on generative learning for lattice Gross-Neveu model accepted at the Scipost Physics Core journal. Congratulations Ankur!</li>
-            <li><b>Oct 2022</b>: Prof. Arora delivered a <a href="http://c4dm.eecs.qmul.ac.uk/news/news.2022-10-11.C4DM_Seminar_-_Vipul_Arora_-_Model_Adaptation_for_Learning_from_Small_Data.html" target="_blank">talk</a> on Model Adaptation for Learning from Small Data at C4DM, Queen Mary University of London.</li>
-            <li><b>July 2022</b>: One <a href="https://ismir2022program.ismir.net/poster_100.html" target="_blank">paper</a> on Audio Fingerprinting accepted at the ISMIR' 22. Congratulations Anup!</li>
+            <li><b>Oct 2026</b>: Paper ("PairAlign: A Framework for Autoregressive Tokenization via Self-Alignment with Applications to Audio Tokenization") accepted at Trans. ML Research (TMLR). Congratulations Adhiraj.</li>
+            <li><b>Sep 2026</b>: Paper ("Evaluating the Intelligibility-Articulatory Fidelity Trade-Off in Speaker-Dependent Articulatory Copy Synthesis") accepted at IEEE SLT. Congratulations Henry.</li>            
+            <li><b>Sep 2026</b>: Paper ("Symbolic Density Estimators for Unnormalized Distributions") accepted at Trans. ML Research (TMLR). Congratulations Vikas, Riyansha and Shashank.</li>
+            <li><b>Jun 2026</b>: Paper ("FUND: Density Flow for Sampling Unnormalised Distributions") accepted at Trans. ML Research (TMLR). Congratulations Vikas.</li>
         </ul>
     </div>
     </p>
     </tr>
-</tbody></table> -->
+</tbody></table> 

@@ -1,6 +1,6 @@
 ---
 layout: member
-category: PhD-Student
+category: alumni
 title: Sumit Kumar
 date: 2019-01-01
 image: krsumit.jpeg

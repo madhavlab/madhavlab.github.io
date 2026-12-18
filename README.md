@@ -185,3 +185,6 @@ To update or remove information, simply update or delete the markdown file assoc
 The template is borrowed from the [SIGMEDIA Group](https://sigmedia.github.io/) website.
 This website is using [Bootstrap](https://getbootstrap.com/) adapted from
 [RT2Lab template](https://github.com/rt2lab/rt2lab.github.io).
+
+## Notes:
+Team category: {alumni, PhD-Student, Masters-Students}

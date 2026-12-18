@@ -1,10 +1,11 @@
 ---
 layout: member
-category: PhD-Student
-title: 'Anup Singh (Visiting)'
+category: alumni
+title: 'Anup Singh'
 image: 'sanup.jpeg'
 date: 2021-01-11
 role: Multimedia Indexing
+hereas: 'Here as: PhD student'
 permalink: 'team/sanup'
 social:
     linkedin: https://www.linkedin.com/in/anup-singh-a84a7476/
